@@ -1,3 +1,4 @@
+# Tiny Tapeout project information
 project:
   title: "ChronoPIO-4: Multi-Core Deterministic Protocol Emulator"
   author: "Nitesh Kumar Mandal"
@@ -6,8 +7,50 @@ project:
   language: "Verilog"
   clock_hz: 60000000
 
+  # How many tiles your design occupies? A single tile is about 167x108 uM.
   tiles: "8x4"
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
   top_module: "tt_um_chronopio4"
 
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "tt_um_chronopio4.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, MISO, SCLK, CS).
+pinout:
+  # Inputs
+  ui[0]: "PROG_CLK"
+  ui[1]: "PROG_DATA"
+  ui[2]: "PROG_LOAD"
+  ui[3]: "CORE_EN"
+  ui[4]: "IN_0"
+  ui[5]: "IN_1"
+  ui[6]: "IN_2"
+  ui[7]: "IN_3"
+
+  # Outputs
+  uo[0]: "OUT_0"
+  uo[1]: "OUT_1"
+  uo[2]: "OUT_2"
+  uo[3]: "OUT_3"
+  uo[4]: "OUT_4"
+  uo[5]: "OUT_5"
+  uo[6]: "OUT_6"
+  uo[7]: "IRQ_FLAG"
+
+  # Bidirectional pins
+  uio[0]: "IO_0"
+  uio[1]: "IO_1"
+  uio[2]: "IO_2"
+  uio[3]: "IO_3"
+  uio[4]: "IO_4"
+  uio[5]: "IO_5"
+  uio[6]: "IO_6"
+  uio[7]: "IO_7"
+
+# Do not change!
+yaml_version: 6
